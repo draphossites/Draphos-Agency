@@ -1,0 +1,4 @@
+# DRAPHOS Agency v1
+Aplicativo estático em português. Abra index.html ou publique os quatro arquivos index.html, style.css, app.js e logo.png na raiz do repositório. Em GitHub Settings > Pages, escolha Deploy from a branch, main e /(root). Também pode importar o repositório na Vercel como site estático.
+
+Inclui cadastro, edição, exclusão, busca, indicadores calculados, CRM e projetos Kanban, financeiro, planner, contratos, academy, equipe, calculadoras, link de WhatsApp e backup JSON. Os dados começam vazios e são gravados em localStorage no navegador. Não use para dados confidenciais sem implementar autenticação e segurança. Não há backend, login, emissão fiscal, assinatura digital, automação de mensagens, upload de documentos ou área de cliente separada. Faça backups regularmente. WhatsApp abre uma mensagem para revisão manual.
